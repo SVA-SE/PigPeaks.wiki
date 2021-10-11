@@ -1,4 +1,4 @@
-Welcome to the PigPeaks wiki!
+# Welcome to the PigPeaks wiki!
 
 PigPeaks is a framework created to apply syndromic surveillance (SyS) on swine reproduction data, coming from the production management software PigVision. The farm's SyS results are presented on a user-friendly dashboard, where the farmers can easily access.
 
@@ -18,7 +18,7 @@ This script, as the name says, extracts the farm's production data from PigVisio
 
 ## _2-create raw data arrays.r_
 
-With the data already extracted, this script "2" groups the data into matrices, where each row is a day, and each column is a different sow. Also creates 2 data frames with every date (by day and by week) from ´start.date´ (chosen in Settings.r script).
+With the data already extracted, this script "2" groups the data into matrices, where each row is a day, and each column is a different sow. Also creates 2 data frames with every date (by day and by week) from 'start.date' (chosen in Settings.r script).
 
 ## _3-tabulate indicators.r_
 
