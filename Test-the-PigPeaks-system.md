@@ -1,0 +1,7 @@
+### _System evaluation.r_
+
+We wanted to assess whether the created syndromic surveillance system would be able to detect an outbreak of an infectious disease. 
+
+Therefore, in the script **_System evaluation.r_** present in the **R** folder, artificial outbreaks of Porcine reproductive and respiratory syndrome (PRRS) were created and then injected into the indicators. Outbreak signals were assumed to follow a log-normal curve, when possible, which is the typical distribution for the rise and fall in the number of infected animals in a typical infectious disease model. To simulate a log-normal curve, we reviewed the animal health and reproduction effects reported during real PRRS outbreaks described in the literature. Outbreaks were assumed to always start in week 1 and last 13 weeks, being therefore confined to a single quarter of the year. 
+
+You can try out to create artificial outbreaks with this script **_System evaluation.r_** using the data **_indicatorsExample.RData_** provided in the **Data_Example** folder. Using the provided example data, the time-series for each indicator, from the second quarter of 2017 until de fourth quarter of 2018 (almost 2 years, 7 quarters in total) are going to be used as the basal farm behavior. Seven copies of each indicator series are going to be created, and a single outbreak signal is going to be injected in each of those copies, always in a different quarter. In total, 70 outbreaks are going to be injected into the 10 indicators.
